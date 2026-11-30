@@ -1,4 +1,4 @@
-Learning cybersecurity by building it. Home labs, Azure, Docker, SIEM, and detection.
+Learning cybersecurity by building it. Home labs, Azure, Docker, SIEM, detection, threat hunting, incident response, IAM, and vulnerability management.
 
 ## Projects
 
