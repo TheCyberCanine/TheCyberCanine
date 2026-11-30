@@ -26,4 +26,3 @@ Learning cybersecurity by building it — home labs, Azure, and containers. Focu
 
 - **Cert path:** Network+ → SC-200 → SC-300 → AZ-104 → SC-500, then CySA+, Linux+, and SecAI+ (CompTIA Security AI)
 - **Projects:** hands-on Sentinel and Defender labs, and Project Casefile — the Wazuh → n8n → Ollama triage → DFIR-IRIS SOAR pipeline, with RAG on top later
-- **More mentor bots** for other subjects — same recipe, new role prompt, new subject folder
