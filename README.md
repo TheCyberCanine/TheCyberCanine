@@ -1,4 +1,4 @@
-Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID and IAM, threat hunting, incident response, vulnerability management, firewalls, and agentic AI security.
+Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID (IAM), threat hunting, incident response, vulnerability management, firewalls, and agentic AI security.
 
 ## Projects
 
