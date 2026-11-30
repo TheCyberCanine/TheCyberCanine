@@ -1,4 +1,4 @@
-Learning cybersecurity by building it. Home labs, Azure, containers, SIEM, detection, threat hunting, incident response, IAM, and vulnerability management.
+Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID and IAM, threat hunting, incident response, and vulnerability management.
 
 ## Projects
 
@@ -10,6 +10,11 @@ Learning cybersecurity by building it. Home labs, Azure, containers, SIEM, detec
 ## What I'm learning
 
 - Networking fundamentals
-- Microsoft cloud security
-- Identity and access management (Entra ID)
-- Detection and incident response
+- Microsoft Sentinel, Defender XDR, and KQL
+- Entra ID — Conditional Access, PIM, and identity security
+- Azure cloud security and Zero Trust
+- SIEM, detection, and threat hunting
+- Incident response and vulnerability management
+- Python for security automation
+- Linux fundamentals
+- Critical infrastructure and OT security fundamentals
