@@ -1,4 +1,4 @@
-Learning cybersecurity by building it. Home labs, Azure, and whatever I can get my hands on.
+Learning cybersecurity by building it. Home labs, Azure, Docker, SIEM, and detection.
 
 ## Projects
 
@@ -11,4 +11,5 @@ Learning cybersecurity by building it. Home labs, Azure, and whatever I can get 
 
 - Networking fundamentals
 - Microsoft cloud security
+- Identity and access management (Entra ID)
 - Detection and incident response
