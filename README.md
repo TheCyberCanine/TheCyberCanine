@@ -14,7 +14,7 @@ Learning cybersecurity by building it — home labs, Azure, and containers. Focu
 - Entra ID — Conditional Access, PIM, and identity security
 - Azure cloud security and Zero Trust
 - SIEM, detection, and threat hunting (Wazuh, Sentinel)
-- Firewalls and network security — Fortinet NSE track, plus pfSense and Sophos XG Home in the lab
+- Firewalls and network security — Fortinet NSE track, plus Sophos XG Home in the lab
 - Incident response and vulnerability management
 - Python for security automation
 - Linux fundamentals
