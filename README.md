@@ -1,7 +1,12 @@
 Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID (IAM), threat hunting, incident response, vulnerability management, firewalls, and agentic AI security.
 
+**What I use**
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607D8B?logo=vmware&logoColor=white) ![TryHackMe](https://img.shields.io/badge/TryHackMe-CC0000?logo=tryhackme&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+**What I'm learning**
 ![Sentinel](https://img.shields.io/badge/Sentinel-0078D4) ![Defender](https://img.shields.io/badge/Defender-107C10) ![Entra ID](https://img.shields.io/badge/Entra%20ID-5C2D91) ![KQL](https://img.shields.io/badge/KQL-F25022) ![Wazuh](https://img.shields.io/badge/Wazuh-044E6E?logo=wazuh&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white)
+
+**Certifications**
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?logo=comptia&logoColor=white) ![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?logo=comptia&logoColor=white) ![Azure Fundamentals AZ-900](https://img.shields.io/badge/Azure%20Fundamentals-AZ--900-0078D4?logo=microsoftazure&logoColor=white)
 
 ## Projects
