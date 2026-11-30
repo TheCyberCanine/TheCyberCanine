@@ -1,4 +1,4 @@
-Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID and IAM, threat hunting, incident response, vulnerability management, and agentic AI security.
+Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID and IAM, threat hunting, incident response, vulnerability management, firewalls, and agentic AI security.
 
 ## Projects
 
@@ -13,9 +13,10 @@ Learning cybersecurity by building it — home labs, Azure, and containers. Focu
 - Microsoft Sentinel, Defender XDR, and KQL
 - Entra ID — Conditional Access, PIM, and identity security
 - Azure cloud security and Zero Trust
-- SIEM, detection, and threat hunting
+- SIEM, detection, and threat hunting (Wazuh, Sentinel)
+- Firewalls and network security — Fortinet NSE track, plus pfSense and Sophos XG Home in the lab
 - Incident response and vulnerability management
 - Python for security automation
 - Linux fundamentals
 - Critical infrastructure and OT security fundamentals
-- Agentic AI security — prompt-injection defense, OWASP Top 10 for LLMs, AI agent supervision, and AI governance (NIST AI RMF)
+- Agentic AI security — Microsoft Perception, Entra Agent ID, Agent 365, prompt-injection defense, OWASP Top 10 for LLMs, AI agent supervision, and AI governance (NIST AI RMF)
