@@ -1,5 +1,10 @@
 Learning cybersecurity by building it — home labs, Azure, and containers. Focused on SIEM and detection, Sentinel and Defender, KQL, Entra ID (IAM), threat hunting, incident response, vulnerability management, firewalls, and agentic AI security.
 
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white) ![Sentinel](https://img.shields.io/badge/Sentinel-0078D4) ![Defender](https://img.shields.io/badge/Defender-107C10) ![Entra ID](https://img.shields.io/badge/Entra%20ID-5C2D91) ![KQL](https://img.shields.io/badge/KQL-F25022) ![Wazuh](https://img.shields.io/badge/Wazuh-044E6E?logo=wazuh&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TheCyberCanine&show_icons=true&theme=dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheCyberCanine&layout=compact&theme=dark&hide_border=true)
+
 ## Projects
 
 - [Zero-Trust-Secured-Local-AI-Study-Assistant](https://github.com/TheCyberCanine/Zero-Trust-Secured-Local-AI-Study-Assistant) — Self-hosted AI study assistant secured with Zero Trust, built on personal hardware for $0.
@@ -26,3 +31,7 @@ Learning cybersecurity by building it — home labs, Azure, and containers. Focu
 
 - **Cert path:** Network+ → SC-200 → SC-300 → AZ-104 → SC-500, then CySA+, Linux+, and SecAI+ (CompTIA Security AI)
 - **Projects:** hands-on Sentinel and Defender labs, and Project Casefile — the Wazuh → n8n → Ollama triage → DFIR-IRIS SOAR pipeline, with RAG on top later
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/connorwgibson)
