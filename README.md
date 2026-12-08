@@ -5,7 +5,7 @@ Learning cybersecurity by building it — home labs, Azure, and containers. Focu
 ## Projects
 
 - [zero-cost-cyber-cloud-network-agent-mentors](https://github.com/TheCyberCanine/zero-cost-cyber-cloud-network-agent-mentors) — Three AI mentor bots that teach me cybersecurity, Azure, and networking from my Obsidian vault. $0, local qwen3:8b, Gemini fallback.
-- [Zero Trust Remote AI Chat](https://github.com/TheCyberCanine/Zero-Trust-Secured-Local-AI-Study-Assistant) — Self-hosted AI study assistant secured with Zero Trust, built on personal hardware for $0.
+- [Zero Trust Remote AI Chat](https://github.com/TheCyberCanine/zero-trust-remote-ai-chat) — Self-hosted AI study assistant secured with Zero Trust, built on personal hardware for $0.
 - [Obsidian-Sync-Visual-Guide](https://github.com/TheCyberCanine/Obsidian-Sync-Visual-Guide) — Visual guide to syncing an Obsidian vault across devices.
 
 ## What I'm learning
