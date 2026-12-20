@@ -28,7 +28,7 @@ Learning cybersecurity by building it: home labs, Azure, and containers. Focused
 ## What's next
 
 - Building toward Microsoft cloud security, with hands-on labs along the way
-- **Projects:** hands-on Sentinel and Defender labs, and Project Casefile (planned, in design): a Wazuh → n8n → Ollama triage → DFIR-IRIS SOAR pipeline, with RAG planned on top
+- **Projects:** hands-on Sentinel and Defender labs, and Agentic SOC (planned, in design): a Wazuh → n8n → Ollama triage → DFIR-IRIS SOAR pipeline, with RAG planned on top
 
 ## Connect
 
